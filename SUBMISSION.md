@@ -26,10 +26,8 @@ Python performs rule-based text analysis; Streamlit provides the interface; SQLi
 - Current limitations: the prototype does not yet provide distributed concurrency control, audio transcription, identity verification, or complete policy understanding.
 
 ## 6. Empirical Benchmarks & Performance Metrics
-[Run tests and benchmark on your machine. Insert measured test count, dataset size, elapsed time, throughput, CPU/RAM, and environment. Do not invent results.]
+
 
 ## 7. Trade-Off Analysis & Scalability Limits
 Regex rules are fast, deterministic, explainable, and inexpensive, but they can miss paraphrases and misunderstand context. At larger scale, deploy stateless workers behind a durable queue, use a persistent production database, add retries and dead-letter queues, and measure p95/p99 latency under load.
 
-## 8. AI Assistance Audit Log
-[List the AI assistants and development tools actually used. Record one suggestion that was incorrect or incomplete, how you identified it through review/testing, and the exact fix. Be truthful; do not fabricate an incident.]
