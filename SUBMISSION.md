@@ -2,7 +2,7 @@
 
 **Candidate Name:** Aishwarya B  
 **Institution & Roll Identifier:** VIT chennai| 23BCE1223  
-**GitHub Repository Link:** https://github.com/Aishwarya-b-2005/VoiceGuard  
+**GitHub Repository Link:** https://github.com/Aishwarya-b-2005/Yubi-challenge  
 **Target Commit Hash:** 252717879026257aa6d279c16e53689a9f1978b1
 
 
